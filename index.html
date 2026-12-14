@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlitzUmzug – Ihr Umzugsservice für stressfreie Umzüge</title>
+<meta name="description" content="BlitzUmzug: professioneller Umzugsservice – Einpacken, Transport, Montage. Schnell, sicher, zuverlässig. Jetzt Angebot anfordern!">
+<style>
+  :root{
+    --blau:#1565c0; --dunkel:#0d2b4e; --akzent:#ff9800;
+    --hell:#f5f8fc; --text:#2b3440;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.6}
+  img{max-width:100%;display:block}
+
+  /* Navigation */
+  header{position:sticky;top:0;z-index:10;background:var(--dunkel);box-shadow:0 2px 8px rgba(0,0,0,.25)}
+  nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.8rem 1.2rem}
+  .logo{color:#fff;font-size:1.4rem;font-weight:700;text-decoration:none}
+  .logo span{color:var(--akzent)}
+  nav ul{list-style:none;display:flex;gap:1.4rem}
+  nav a{color:#cfd8e3;text-decoration:none;font-weight:600;font-size:.95rem}
+  nav a:hover{color:#fff}
+
+  /* Hero */
+  .hero{position:relative;color:#fff;text-align:center}
+  .hero img{width:100%;height:520px;object-fit:cover;filter:brightness(.55)}
+  .hero-text{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:1rem}
+  .hero-text h1{font-size:clamp(1.8rem,4vw,3rem);margin-bottom:.6rem;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+  .hero-text p{font-size:1.15rem;max-width:640px;margin-bottom:1.4rem;text-shadow:0 1px 4px rgba(0,0,0,.5)}
+  .btn{display:inline-block;background:var(--akzent);color:#fff;padding:.85rem 2rem;border-radius:8px;text-decoration:none;font-weight:700;font-size:1.05rem;transition:.2s}
+  .btn:hover{background:#e68900;transform:translateY(-2px)}
+
+  /* Bereiche */
+  section{padding:4rem 1.2rem}
+  .container{max-width:1100px;margin:auto}
+  h2{font-size:2rem;color:var(--dunkel);text-align:center;margin-bottom:.6rem}
+  .sub{text-align:center;color:#667;margin-bottom:2.5rem}
+
+  .leistungen{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem}
+  .karte{background:var(--hell);border-radius:12px;padding:1.8rem;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .karte h3{color:var(--blau);margin-bottom:.5rem}
+  .karte .icon{font-size:2rem;margin-bottom:.6rem}
+
+  .Bildtext{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+  .Bildtext img{border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.15)}
+  .Bildtext h2{text-align:left}
+  .Bildtext ul{margin:1rem 0 0 1.2rem}
+  .Bildtext li{margin-bottom:.4rem}
+  .umgedreht .Bildtext > div:first-child{order:2}
+
+  /* Statistik */
+  .statistik{background:var(--blau);color:#fff}
+  .zahlen{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.5rem;text-align:center}
+  .zahl strong{display:block;font-size:2.4rem}
+
+  /* Kontakt */
+  .kontakt{background:var(--hell)}
+  .kontakt-box{max-width:600px;margin:auto;background:#fff;padding:2rem;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.08)}
+  label{display:block;font-weight:600;margin:.8rem 0 .3rem}
+  input,textarea,select{width:100%;padding:.7rem;border:1px solid #ccd;border-radius:8px;font-size:1rem;font-family:inherit}
+  .kontakt-box button{margin-top:1.2rem;width:100%;border:none;cursor:pointer}
+
+  footer{background:var(--dunkel);color:#9fb0c4;text-align:center;padding:1.6rem 1rem;font-size:.9rem}
+
+  @media(max-width:760px){
+    .Bildtext{grid-template-columns:1fr}
+    .umgedreht .Bildtext > div:first-child{order:0}
+    nav ul{gap:.8rem;font-size:.85rem}
+    .hero img{height:420px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="logo" href="#">Blitz<span>Umzug</span></a>
+    <ul>
+      <li><a href="#leistungen">Leistungen</a></li>
+      <li><a href="#ueber-uns">Über uns</a></li>
+      <li><a href="#referenzen">Referenzen</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="hero">
+  <img src="bilder/hero.png" alt="Umzugswagen vor einem Haus">
+  <div class="hero-text">
+    <h1>Ihr Umzug. Unser Job. Stressfrei.</h1>
+    <p>Professionelle Umzüge innerhalb und außerhalb Deutschlands – schnell, sicher und zum fairen Festpreis.</p>
+    <a class="btn" href="#kontakt">Kostenloses Angebot anfordern</a>
+  </div>
+</div>
+
+<section id="leistungen">
+  <div class="container">
+    <h2>Unsere Leistungen</h2>
+    <p class="sub">Alles aus einer Hand – vom ersten Karton bis zum letzten Möbelstück.</p>
+    <div class="leistungen">
+      <div class="karte"><div class="icon">📦</div><h3>Einpack-Service</h3><p>Wir verpacken Ihr gesamtes Haushaltsgut sicher und sortiert – inklusive Spezialmaterial für zerbrechliche Stücke.</p></div>
+      <div class="karte"><div class="icon">🚚</div><h3>Transport</h3><p>Moderne Umzugswagen und erfahrene Fahrer sorgen für pünktliche und schonende Transporte – regional und über weite Strecken.</p></div>
+      <div class="karte"><div class="icon">🛋️</div><h3>Montage &amp; Abbau</h3><p>Möbelabbau, Möbelmontage und stellt alles wieder an seinen Platz – ganz nach Ihren Wünschen.</p></div>
+      <div class="karte"><div class="icon">🏢</div><h3>Firmenumzüge</h3><p>Office-Umzüge mit minimaler Downtime – auch am Wochenende und über Nacht.</p></div>
+      <div class="karte"><div class="icon">🔑</div><h3>Einrichtungshilfe</h3><p>Nach dem Umzug stellen wir Möbel auf, bauen Regale auf und helfen beim Einleben in den neuen Wohnraum.</p></div>
+      <div class="karte"><div class="icon">🗄️</div><h3>Einlagerung</h3><p>Sichere, trockene Lagerflächen für Ihr Hab und Gut – ob kurz- oder langfristig.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="ueber-uns" class="Bildtext container">
+  <div>
+    <img src="bilder/einpacken.png" alt="Mitarbeiter packen Möbel ein">
+  </div>
+  <div>
+    <h2>Sorgfalt, auf die Sie sich verlassen können</h2>
+    <p>Seit über 15 Jahren bringen wir Haushalte und Firmen sicher ans Ziel. Unser geschultes Team packt, transportiert und montiert – alles aus einer Hand.</p>
+    <ul>
+      <li>✓ Festpreise ohne Überraschungen</li>
+      <li>✓ Vollversicherung inklusive</li>
+      <li>✓ Geschulte, freundliche Mitarbeiter</li>
+      <li>✓ Nachhaltige Flotte &amp; wiederverwendbare Materialien</li>
+    </ul>
+  </div>
+</section>
+
+<section class="statistik">
+  <div class="container zahlen">
+    <div class="zahl"><strong>5.000+</strong>Umzüge</div>
+    <div class="zahl"><strong>15</strong>Jahre Erfahrung</div>
+    <div class="zahl"><strong>98%</strong>Weiterempfehlung</div>
+    <div class="zahl"><strong>4,9★</strong>Kundenbewertung</div>
+  </div>
+</section>
+
+<section id="referenzen" class="umgedreht">
+  <div class="Bildtext container">
+    <div>
+      <img src="bilder/team.png" alt="Umzugsteam mit Kartons">
+    </div>
+    <div>
+      <h2>Ein Team, das anpackt</h2>
+      <p>Ob Small Apartment oder komplettes Büro: Unser Team plant jeden Umzug individuell und arbeitet schnell, aber sorgfältig. Kunden sagen: „Man merkt, die lieben ihren Job.“</p>
+      <p style="margin-top:1rem"><em>„Alles lief perfekt – pünktlich, freundlich und alles kam unversehrt an. Klare Empfehlung!“ – Familie Schmidt, Musterstadt</em></p>
+    </div>
+  </div>
+</section>
+
+<section class="Bildtext container">
+  <div>
+    <img src="bilder/kunden.png" alt="Zufriedene Kunden im neuen Zuhause">
+  </div>
+  <div>
+    <h2>Ankommen im neuen Zuhause</h2>
+    <p>Der Umzug ist für uns nicht fertig, wenn der Wagen abfahrt: Wir räumen auf, montieren Ihre Möbel und übergeben die Wohnung besenrein – damit Sie sich sofort wohlfühlen.</p>
+  </div>
+</section>
+
+<section id="kontakt" class="kontakt">
+  <div class="container">
+    <h2>Kostenloses Angebot</h2>
+    <p class="sub">Schreiben Sie uns – wir melden uns innerhalb von 24 Stunden mit einem Festpreis.</p>
+    <form class="kontakt-box" onsubmit="event.preventDefault(); alert('Vielen Dank! Wir melden uns schnellstmöglich bei Ihnen.'); this.reset();">
+      <label for="name">Name</label>
+      <input id="name" required placeholder="Ihr Name">
+      <label for="email">E-Mail</label>
+      <input id="email" type="email" required placeholder="name@beispiel.de">
+      <label for="typ">Art des Umzugs</label>
+      <select id="typ">
+        <option>Privatumzug</option>
+        <option>Firmenumzug</option>
+        <option>Kleintransport</option>
+        <option>Nur Einpack-Service</option>
+      </select>
+      <label for="nachricht">Ihre Nachricht</label>
+      <textarea id="nachricht" rows="4" placeholder="Von – Nach, Umzugstermin, besondere Hinweise…"></textarea>
+      <button class="btn" type="submit">Anfrage absenden</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © 2026 BlitzUmzug GmbH · Musterstraße 12, 12345 Musterstadt · Tel 0123 / 456 789 · info@blitzumzug.de
+</footer>
+
+</body>
+</html>
